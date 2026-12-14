@@ -1,100 +1,68 @@
-<div align="center">
+# AI 서비스 · 백엔드 개발자
 
-# Portfolio · zln02
+선생님이 수업 자료를 만들고, 지역 홍보 담당자가 영상을 완성하는 과정을 돕습니다.  
+Python과 FastAPI로 서비스를 만들고 배포합니다. 사용자가 혼자 마칠 수 있었는지까지 확인합니다.
 
-### AI 서비스를 기획부터 운영까지.
+[**화면으로 보는 포트폴리오 ↗**](https://zln02.github.io/)　·　[곁눈 43초 시연](https://zln02.github.io/gyeotnun/watch.html)　·　[메일 보내기](mailto:wlsdud5035@gmail.com)
 
-1년 동안 **데이터 → 모델 → 서비스 → 운영** 순서로 범위를 넓혀 왔습니다.<br>
-지금은 AI로 **실제 사람들이 쓰는 서비스**를 만들고, 직접 배포해서 운영합니다.
+## 대표 작업
 
-신입 개발자 · 컴퓨터공학 전공
+### 01　한 문장으로 만드는 수업 자료
 
-<a href="https://zln02.github.io"><img src="https://img.shields.io/badge/포트폴리오_보기-zln02.github.io-ff4f7b?style=for-the-badge" alt="Portfolio"></a>
-<a href="mailto:wlsdud5035@gmail.com"><img src="https://img.shields.io/badge/메일-wlsdud5035@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+“5학년 과학 시간에 쓸 태양계 퀴즈를 만들어 줘.”
 
-</div>
+[교사 스튜디오](https://github.com/zln02/teacher-studio)는 요청에 맞는 제작 도구를 골라 수업 자료를 만듭니다. 제작 도구 **8개**와 자동 점검 **4개**를 구성했습니다.
 
-<br>
+<a href="https://github.com/zln02/teacher-studio"><img src="https://github.com/zln02/teacher-studio/raw/main/docs/gallery/ex-quiz-solar-system.gif" width="660" alt="교사 스튜디오에서 만든 태양계 퀴즈의 문제 선택과 정답 공개 화면"></a>
 
-## 👀 한눈에 보기
+### 02　이 문자는 어디서 확인할 수 있을까요?
 
-| 프로젝트 | 한 줄 설명 | 상태 |
-|:--|:--|:--|
-| **학교 AI 업무 도우미** | 선생님들이 AI를 업무에 쓰도록 돕는 학교 사이트 | 🟢 운영 중 · 혼자 개발 |
-| **[수업 자료 AI 제작 도구](https://github.com/zln02/teacher-studio)** <sub>교사 스튜디오</sub> | 선생님이 말 한 줄로 수업 게임·슬라이드를 만드는 AI 도구 | 🟢 무료 공개 |
-| **관광 홍보 쇼츠 AI** <sub>AI-이음</sub> | 관광지를 고르면 사실 확인된 홍보 쇼츠를 만들어 주는 AI | 🟡 현장 실증 · 코드 비공개 |
-| **[의심 문자 확인 AI](https://github.com/zln02/gyeotnun)** <sub>곁눈</sub> | 어르신이 받은 의심 문자를 함께 확인해 주는 AI | 🏅 해커톤 아이디어상 |
-| **[감염병 조기경보 실험](https://github.com/zln02/urban-immune-system)** <sub>Urban Immune</sub> | 생활 데이터로 감염병 유행을 미리 알리려 한 실험 | 🏆 공모전 대상 |
-| **[IoT 가전 제어 시제품](https://github.com/zln02/thinq-workspace-sentinel)** <sub>ThinQ Sentinel</sub> | 요양병원 감염 위험에 맞춰 LG 가전을 켜는 IoT 시제품 | 🏅 DX School 장려상 |
-| **[코인·주식 자동매매](https://github.com/zln02/quant-agent)** <sub>Quant Agent</sub> | 코인·주식 자동매매 시스템, 4개월 운영 후 종료 | 📦 보관 |
+[곁눈](https://github.com/zln02/gyeotnun)은 의심스러운 문자를 받았을 때 공식 자료와 확인 질문을 함께 보여 줍니다. 6인 팀에서 API·데이터베이스·배포와 평가를 맡았습니다.
 
-<br>
+평가 자료를 30건에서 120건으로 늘렸습니다. 초기 30건 중 22건을 채점했을 때 95.5%였던 일치율은 확대 평가에서 **71.4%**, 별도 30건에서 **70.0%**였습니다. [평가 방법과 한계](https://github.com/zln02/gyeotnun#readme) · [예시 문자로 체험](https://zln02.github.io/gyeotnun/)
 
-## 🎬 움직이는 걸로 보기
+### 03　혼자서 홍보 영상 한 편을 완성할 수 있을까요?
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<img src="noan-demo.gif" alt="학교 AI 업무 도우미 사용 화면">
-<br><b>학교 AI 업무 도우미</b> <sub>(기관 이름은 가림)</sub><br>
-<sub>"무엇을 하시려고요?"로 시작해 업무를 고르면 따라 할 순서와 AI에게 보낼 문장을 보여 줍니다.</sub>
-</td>
-<td width="50%" valign="top">
-<img src="https://github.com/zln02/teacher-studio/raw/main/docs/gallery/ex-quiz-solar-system.gif" alt="교사 스튜디오로 만든 태양계 퀴즈쇼">
-<br><b>수업 자료 AI 제작 도구</b> <sub>교사 스튜디오</sub><br>
-<sub>「5학년 과학 태양계 퀴즈쇼 만들어 줘」 한 줄로 만든 결과입니다.</sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<img src="ieum-flow.gif" alt="AI-이음 제작 화면 4단계">
-<br><b>관광 홍보 쇼츠 AI</b> <sub>AI-이음</sub><br>
-<sub>장소 고르기 → 대본 → 만들기 → 받기. 만들기 전에 사실·저작권·AI 표시를 확인합니다.</sub>
-</td>
-<td width="50%" valign="top">
-<b>의심 문자 확인 AI</b> <sub>곁눈</sub> — <a href="https://zln02.github.io/gyeotnun/watch.html">43초 시연 영상 ▶</a><br>
-<sub>AI가 "안전합니다"라고 판정하는 대신, 공식 근거와 "이건 확인해 보셨나요?" 질문을 보여 줍니다.</sub>
-<br><br>
-<b>더 자세한 내용</b> — <a href="https://zln02.github.io">포트폴리오 페이지 ▶</a><br>
-<sub>실제 화면과 시연으로 프로젝트를 볼 수 있습니다.</sub>
-</td>
-</tr>
-</table>
+**AI-이음**에서 장소 선택부터 대본 검토, 영상 제작, 다운로드까지 연결했습니다. 3인 팀에서 제작 과정과 서버 운영, 성과 분석을 맡았습니다. 11월 현장 시험에서 **9명 중 8명**이 혼자 영상을 완성했습니다.
 
-<br>
+<details>
+<summary>영상 제작 과정과 학교 업무 도우미 시연 보기</summary>
 
-## 🧩 할 줄 아는 것 · 해 본 것
+#### 관광 홍보 영상　·　AI-이음
 
-| 할 줄 아는 것 | 실제로 해 본 것 |
-|:--|:--|
-| **AI 서비스 서버 개발** | 공식 문서를 먼저 찾아 근거로 쓰는 구조(RAG)의 근거 검색·질문 생성 API — 의심 문자 확인 AI |
-| **배포와 운영** | Docker·nginx로 클라우드 배포, 사용량 경고·삭제 안전장치 연결 · 선생님들이 실제로 쓰는 학교 사이트를 혼자 운영 |
-| **AI가 정해진 도구 안에서 일하게 만들기** | 미리 시험한 제작 도구 8가지와 자동 점검 4가지 — 수업 자료 AI 제작 도구 (무료 공개) |
-| **데이터 수집과 평가** | 17개 시·도 데이터 수집 파이프라인, 시간 순서를 지킨 검증, 실제 통계와 대조 — 감염병 조기경보 실험 |
-| **현장 문제 해결과 협업** | 3인 팀으로 만들어 현장 담당자들과 직접 시험 — 관광 홍보 쇼츠 AI |
+대본에 쓰인 출처와 AI 표시를 확인하고 담당자가 영상을 검토합니다. 서비스 코드는 비공개입니다.
 
-<br>
+<img src="ieum-flow.gif" width="660" alt="장소를 고르고 대본을 검토한 뒤 홍보 영상을 만들어 내려받는 네 단계">
 
-## 🛠 주로 쓰는 것
+#### 학교 AI 업무 도우미　·　1인 개발과 운영
 
-**서버·배포** — 서버를 만들고, 컨테이너로 포장해 클라우드에 올리고, 문제가 생기면 알림이 오게 합니다.<br>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"> <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white"> <img src="https://img.shields.io/badge/GCP-4285F4?style=flat-square&logo=googlecloud&logoColor=white"> <img src="https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white">
+교사 12명을 위해 업무별 순서와 예문을 한곳에 모았습니다. 글자가 14px보다 작은 곳을 16쪽에서 조사하고 **435곳에서 39곳**으로 줄였습니다.
 
-**AI** — AI가 답하기 전에 공식 문서를 먼저 찾게 하는 구조(RAG)와, AI가 정해진 도구·점검 규칙 안에서 일하게 하는 틀을 만듭니다.<br>
-<img src="https://img.shields.io/badge/Claude_API-D97757?style=flat-square&logo=anthropic&logoColor=white"> <img src="https://img.shields.io/badge/OpenAI_API-412991?style=flat-square&logo=openai&logoColor=white"> <img src="https://img.shields.io/badge/RAG-5A67D8?style=flat-square"> <img src="https://img.shields.io/badge/Claude_Code-000000?style=flat-square"> <img src="https://img.shields.io/badge/Codex_CLI-111111?style=flat-square"> <img src="https://img.shields.io/badge/MCP-333333?style=flat-square">
+<img src="noan-demo.gif" width="660" alt="학교 업무를 선택하면 단계별 안내와 복사할 수 있는 예문이 나타나는 화면">
 
-**데이터** — 데이터를 모아 모델을 만들고, 미래 정보가 섞이지 않게 시간 순서대로 검증합니다.<br>
-<img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white"> <img src="https://img.shields.io/badge/XGBoost-337AB7?style=flat-square"> <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"> <img src="https://img.shields.io/badge/SBERT-EE4C2C?style=flat-square&logo=pytorch&logoColor=white">
+</details>
 
-<br>
+## 더 살펴볼 프로젝트
 
-## 🏅 이력
+- [감염병 조기경보 실험](https://github.com/zln02/urban-immune-system)　17개 지역의 생활 데이터로 만든 신호를 실제 신고 자료와 대조했습니다.
+- [ThinQ Workspace Sentinel](https://github.com/zln02/thinq-workspace-sentinel)　실내 센서 값에 따라 공기청정기가 작동하고 원래 상태로 돌아오는 과정을 시연했습니다.
+- [Quant Agent](https://github.com/zln02/quant-agent)　자동매매 시스템을 4개월 운영하며 외부 서비스 장애에 대응한 과정을 기록했습니다. 운영은 종료했습니다.
 
-**LG전자 DX School 5기 수료** (992시간) · **중학교 AI교육 코디네이터** (2026.09 –) · 정보처리기사 필기 합격
+## 기술을 적용한 곳
 
-| 시기 | 수상 |
-|:--|:--|
-| 2026.09 | K-디지털 트레이닝 해커톤 아이디어상 · 의심 문자 확인 AI |
-| 2026.06 | LG전자 DX School DX 프로젝트 장려상 · IoT 가전 제어 시제품 |
-| 2026.03 | LG전자 DX School CX 프로젝트 최우수상 |
-| 2026.03 | 한국능률협회 데이터로 미래를 그리는 AI 아이디어 공모전 **대상** · 감염병 조기경보 실험 |
+| 분야 | 주요 도구와 경험 |
+| --- | --- |
+| 서비스 개발 | Python · FastAPI · PostgreSQL로 API와 데이터 흐름 설계 |
+| AI와 데이터 | Claude API · OpenAI API · RAG · SBERT · pandas · XGBoost로 검색과 예측을 시험하고 결과 비교 |
+| 배포와 운영 | Docker · nginx · AWS · GCP로 배포하고 사용량과 장애 감시 |
+| 개발 자동화 | Claude Code · Codex CLI · MCP로 반복 작업과 결과 점검 연결 |
+
+## 교육과 수상
+
+신입 개발자 · 컴퓨터공학 전공 · 중학교 AI교육 코디네이터(2026.09–)  
+LG전자 DX School 5기 수료(992시간) · 정보처리기사 필기 합격
+
+- **2026.09**　K-디지털 트레이닝 해커톤 아이디어상 · 곁눈
+- **2026.06**　LG전자 DX School DX 프로젝트 장려상 · ThinQ Workspace Sentinel
+- **2026.03**　LG전자 DX School CX 프로젝트 최우수상
+- **2026.03**　한국능률협회 데이터로 미래를 그리는 AI 아이디어 공모전 **대상** · 감염병 조기경보 실험
