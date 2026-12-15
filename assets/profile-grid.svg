@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="172" viewBox="0 0 720 172" role="img" aria-labelledby="title description">
+  <title id="title">zln02</title>
+  <desc id="description">The zln02 handle drawn on a grid of contribution-style squares.</desc>
+  <style>
+    svg {
+      --panel: #edf6f0;
+      --border: #bfd6c7;
+      --grid: #daeae0;
+      --trace: #a5ceba;
+      --spark: #6aac8e;
+      --letter: #184a3d;
+      --digit: #166951;
+    }
+
+    .panel { fill: var(--panel); stroke: var(--border); }
+    .cell { fill: var(--grid); }
+    .trace { fill: var(--trace); }
+    .spark { fill: var(--spark); }
+    .handle { fill: var(--letter); }
+    .digits { fill: var(--digit); }
+
+    @media (prefers-color-scheme: dark) {
+      svg {
+        --panel: #0e201c;
+        --border: #315447;
+        --grid: #1c362e;
+        --trace: #2e594a;
+        --spark: #4b8c71;
+        --letter: #c7f9e1;
+        --digit: #6de7b0;
+      }
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+      .pixel {
+        animation: reveal 320ms ease-out var(--delay, 0ms) backwards;
+      }
+    }
+
+    @keyframes reveal {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+  </style>
+  <defs>
+    <pattern id="contribution-grid" x="18" y="20" width="12" height="12" patternUnits="userSpaceOnUse">
+      <rect class="cell" width="9" height="9" rx="2"/>
+    </pattern>
+  </defs>
+
+  <rect class="panel" x=".5" y=".5" width="719" height="171" rx="15"/>
+  <rect x="30" y="20" width="660" height="132" fill="url(#contribution-grid)"/>
+  <g aria-hidden="true">
+    <path class="trace" d="M44 56h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M56 56h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M68 56h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M68 44h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M80 44h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M92 44h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M92 32h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M116 32h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M116 44h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M116 56h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M116 68h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M128 68h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M140 68h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M152 68h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M152 80h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M152 92h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M164 92h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M176 92h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M44 92h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M56 92h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M56 104h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M68 104h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M80 104h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M80 116h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M92 116h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M104 116h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M116 116h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M116 104h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M128 104h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M140 104h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M140 116h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M140 128h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M164 128h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M176 128h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M548 44h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M560 44h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M560 56h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M572 56h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M584 56h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M584 44h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M596 44h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M608 44h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M608 32h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M620 32h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M632 32h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M632 44h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M644 44h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M656 44h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M656 56h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M668 56h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M668 68h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M680 68h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M548 92h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M560 92h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M572 92h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M572 104h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M584 104h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M596 104h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M596 116h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M608 116h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M620 116h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M632 116h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M632 104h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M644 104h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M656 104h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M656 116h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M656 128h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M680 128h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z"/>
+    <path class="spark" d="M68 56h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M92 32h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M116 56h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M152 92h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M80 116h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M140 104h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M176 128h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M560 56h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M608 44h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M632 32h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M668 68h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M572 92h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M596 116h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M632 104h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M656 128h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z"/>
+  </g>
+  <g class="handle" aria-hidden="true">
+    <!-- Z -->
+    <g>
+      <path class="pixel" style="--delay:0ms" d="M188 44h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M188 104h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M188 116h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z"/>
+      <path class="pixel" style="--delay:38ms" d="M200 44h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M200 92h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M200 116h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z"/>
+      <path class="pixel" style="--delay:76ms" d="M212 44h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M212 80h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M212 116h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z"/>
+      <path class="pixel" style="--delay:114ms" d="M224 44h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M224 68h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M224 116h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z"/>
+      <path class="pixel" style="--delay:152ms" d="M236 44h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M236 56h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M236 116h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z"/>
+    </g>
+    <!-- L -->
+    <g>
+      <path class="pixel" style="--delay:228ms" d="M260 44h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M260 56h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M260 68h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M260 80h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M260 92h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M260 104h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M260 116h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z"/>
+      <path class="pixel" style="--delay:266ms" d="M272 116h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z"/>
+      <path class="pixel" style="--delay:304ms" d="M284 116h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z"/>
+      <path class="pixel" style="--delay:342ms" d="M296 116h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z"/>
+      <path class="pixel" style="--delay:380ms" d="M308 116h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z"/>
+    </g>
+    <!-- N -->
+    <g>
+      <path class="pixel" style="--delay:456ms" d="M332 44h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M332 56h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M332 68h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M332 80h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M332 92h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M332 104h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M332 116h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z"/>
+      <path class="pixel" style="--delay:494ms" d="M344 56h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M344 68h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z"/>
+      <path class="pixel" style="--delay:532ms" d="M356 80h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z"/>
+      <path class="pixel" style="--delay:570ms" d="M368 92h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M368 104h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z"/>
+      <path class="pixel" style="--delay:608ms" d="M380 44h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M380 56h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M380 68h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M380 80h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M380 92h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M380 104h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M380 116h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z"/>
+    </g>
+    <!-- 0 -->
+    <g class="digits">
+      <path class="pixel" style="--delay:684ms" d="M404 56h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M404 68h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M404 80h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M404 92h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M404 104h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z"/>
+      <path class="pixel" style="--delay:722ms" d="M416 44h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M416 56h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M416 104h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M416 116h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z"/>
+      <path class="pixel" style="--delay:760ms" d="M428 44h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M428 80h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M428 116h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z"/>
+      <path class="pixel" style="--delay:798ms" d="M440 44h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M440 56h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M440 104h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M440 116h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z"/>
+      <path class="pixel" style="--delay:836ms" d="M452 56h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M452 68h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M452 80h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M452 92h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M452 104h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z"/>
+    </g>
+    <!-- 2 -->
+    <g class="digits">
+      <path class="pixel" style="--delay:912ms" d="M476 56h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M476 116h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z"/>
+      <path class="pixel" style="--delay:950ms" d="M488 44h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M488 104h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M488 116h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z"/>
+      <path class="pixel" style="--delay:988ms" d="M500 44h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M500 92h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M500 116h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z"/>
+      <path class="pixel" style="--delay:1026ms" d="M512 44h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M512 80h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M512 116h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z"/>
+      <path class="pixel" style="--delay:1064ms" d="M524 56h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M524 68h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z M524 116h5q2 0 2 2v5q0 2-2 2h-5q-2 0-2-2v-5q0-2 2-2z"/>
+    </g>
+  </g>
+</svg>
