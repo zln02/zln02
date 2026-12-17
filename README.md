@@ -2,9 +2,15 @@
 
 # 박진영 · Python 기반 AI 서비스 개발자
 
-FastAPI와 PostgreSQL로 서버를 만들고 AWS에 배포했습니다. AI가 질문을 만들지 못하거나 보고서에 잘못된 숫자가 들어가는 상황을 재현해, 코드가 문제를 찾아내는지 확인합니다.
+영상 제작과 교사 업무를 자동화합니다. Python과 FastAPI로 서버를 만들고, JavaScript로 교사용 화면을 구현했습니다. AI가 만든 결과를 어떻게 확인할지까지 설계합니다.
 
 [**포트폴리오**](https://zln02.github.io/)　·　[곁눈 체험](https://zln02.github.io/gyeotnun/)　·　[교사용 업무 안내](https://zln02.github.io/noan-ai/)　·　[이메일](mailto:wlsdud5035@gmail.com)
+
+## 담당자가 대본을 승인하면 영상 제작을 시작합니다
+
+**[AI-이음](https://zln02.github.io/#s10)**　3인 팀에서 관광 홍보 영상의 대본 작성, 영상 생성과 편집 단계를 서버에서 연결하고 운영과 결과 분석을 맡았습니다. 11월 현장 시험에서 참가자 9명 중 8명이 영상을 완성했습니다. 팀이 시험 제작한 10편은 별도 기록입니다.
+
+[영상 제작 화면](https://zln02.github.io/#s11)　·　[서비스 기획과 검토 절차](https://zln02.github.io/ai-ieum-site/)
 
 ## 서버가 응답했는데, AI는 제 역할을 했을까?
 
@@ -22,12 +28,13 @@ FastAPI와 PostgreSQL로 서버를 만들고 AWS에 배포했습니다. AI가 �
 
 [**오류를 넣고 확인하는 테스트**](https://github.com/zln02/teacher-studio/blob/main/tools/test_report_integrity.py)　·　[보고서 검사 코드](https://github.com/zln02/teacher-studio/blob/main/skills/teacher-data/scripts/check_report.py#L155-L223)　·　[수업 자료 예시](https://zln02.github.io/#s5)
 
+**LLM 평가 일괄 처리**　수업자료 과제 8개를 네 조건으로 비교했습니다. Python으로 최대 두 작업을 동시에 실행하고, 다시 시작할 때 완료한 작업은 건너뜁니다. [작업 기록과 재시도](https://github.com/zln02/teacher-studio/blob/main/docs/research/ceiling-eval-2026-11/raw/orch.py#L329-L354) · [동시 실행](https://github.com/zln02/teacher-studio/blob/main/docs/research/ceiling-eval-2026-11/raw/orch.py#L431-L448) · [과제마다 달랐던 결과](https://github.com/zln02/teacher-studio/blob/main/docs/research/ceiling-eval-2026-11/README.md)
+
 <sub>곁눈 후속 실험과 보고서 테스트는 2026년 12월에 Codex의 도움을 받아 합성 데이터로 진행했습니다.</sub>
 
-## 학교와 영상 제작 현장에서
+## 교사용 웹 도구와 현장 연수
 
 - **[학교 AI 업무 도우미](https://github.com/zln02/noan-ai)**　중학교 교사 12명을 위한 사이트를 혼자 기획하고 운영합니다. 업무별 안내서 25장과 도구 46개를 정리하고 교원 연수를 두 차례 진행했습니다. [16개 페이지에서 작은 글씨를 점검해](https://github.com/zln02/noan-ai/blob/main/tools/ux-readability.py) 14픽셀 미만인 곳을 435곳에서 39곳으로 줄였습니다.
-- **[AI-이음](https://zln02.github.io/#s10)**　3인 팀에서 관광 홍보 영상의 대본 작성, 영상 생성과 편집 단계를 서버에서 연결하고 운영과 결과 분석을 맡았습니다. 11월 현장 시험에서 참가자 9명 중 8명이 영상을 완성했습니다. 팀이 시험 제작한 10편은 별도 기록입니다.
 
 <details>
 <summary>업무 안내 · 태양계 퀴즈 · 관광 홍보 영상 제작 화면 보기</summary>
